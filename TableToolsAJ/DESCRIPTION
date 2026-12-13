@@ -1,0 +1,17 @@
+Package: TableToolsAJ
+Title: Table Tools for Clifton Insight reports (AJ)
+Version: 0.0.0.9000
+Authors@R: 
+    person("Alexander", "Jarde", , "alexander.jarde@cliftoninsight.co.uk", role = c("aut", "cre"))
+Description: Set of tools to assist the database processing and table formatting for Clifton Insight SLR reports. To be used in tandem with the TableEditor Excel file.
+License: `use_mit_license()`, `use_gpl3_license()` or friends to pick a
+    license
+Config/roxygen2/version: 8.1.0
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Imports: 
+    DescTools,
+    ggplot2,
+    readr,
+    readxl,
+    stringr
